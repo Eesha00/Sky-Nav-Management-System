@@ -1,0 +1,11 @@
+NewYork 300
+London 250
+Paris 200
+Rome 180
+Dubai 400
+Tokyo 350
+Singapore 280
+Sydney 270
+Lahore 150
+Islamabad 180
+Karachi 120
